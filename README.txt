@@ -14,3 +14,4 @@ Events/seminars images:
 assets/events/1.PNG ... 6.PNG
 
 Update the # placeholders for LinkedIn and Facebook in index.html with your official profile URLs.
+test
